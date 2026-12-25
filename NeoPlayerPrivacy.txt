@@ -1,0 +1,54 @@
+# Privacy Policy
+
+**Effective date: October 14, 2026**
+
+TFSC built the **NeoPlayer – Video & Music** app as a **free media player**.  
+This SERVICE is provided at no cost and is intended for use **"AS IS"**.
+
+This page informs you of our policies regarding the collection, use, and disclosure of personal information when you use our Service.
+
+## Information We Collect and Use
+
+The app primarily operates **locally**:  
+It accesses local media files (videos and music) stored on your device only with your explicit permission (e.g., storage or media permissions on Android). All local media processing happens **entirely on your device**.
+
+To keep the app free, maintain performance, and deliver personalized or non-personalized advertisements, we integrate third-party SDKs provided by Google, including **Firebase** and **Google AdMob**. These SDKs may automatically collect certain anonymized or pseudonymized data, including:
+
+- **Device and Other Identifiers:** Android Advertising ID, Firebase Installation ID, or App instance IDs.
+- **Approximate Location Data:** Coarse location inferred from IP addresses for ad localization and analytics.
+- **App Activity & Usage Data:** Interactions with ads (clicks/impressions) and app performance metrics.
+- **Crash Logs & Diagnostics:** Detailed stack traces and diagnostic data (via Firebase Crashlytics) to diagnose and fix bugs.
+
+**No direct personally identifiable information** (such as your name, email address, phone number, or precise home location) is collected or stored by us.
+
+## How Data is Used
+
+The data collected by third-party SDKs is used strictly for:
+- **Advertising and Marketing:** Serving, targeting, and measuring the performance of ads via Google AdMob.
+- **Analytics & App Improvement:** Monitoring usage trends and optimizing app functionality via Firebase Analytics.
+- **Crash Reporting & Diagnostics:** Identifying and fixing app crashes via Firebase Crashlytics.
+
+## Third-Party Privacy Policies
+
+Our app uses third-party services that may collect information used to identify your device. Below are the links to the privacy policies of the third-party service providers used by the app:
+
+* [Google Play Services](https://policies.google.com/privacy)
+* [Google AdMob](https://support.google.com/admob/answer/6128543?hl=zh-CN)
+* [Firebase Crashlytics & Analytics](https://firebase.google.com/support/privacy)
+
+## Permissions
+
+The app requests storage/media permissions **only** to allow browsing and playing your local media files. These permissions are **not** used to collect, upload, or transmit your private media files off your device.
+
+## Children's Privacy
+
+Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.
+
+## Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+
+## Contact Us
+
+If you have any questions or concerns about this Privacy Policy, please contact us at:  
+**developvplayer@gmail.com**
